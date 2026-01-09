@@ -1,0 +1,7 @@
+::test1::associez les pays à leur.s langue.s officielle.s {
+	=France->français
+	=Allemagne->allemand
+	=États-unis->aucune
+	=Suisse->allemand
+	}
+
